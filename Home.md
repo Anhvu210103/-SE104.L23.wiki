@@ -4,7 +4,7 @@
 ### 2. Lê Quốc Trung
 ### 3. Nguyễn Trọng Doanh
 # Vấn đề thực tế
-
+anh khách hàng của chúng tôi vừa được bố cho quản lí một cửa hàng bán đồ điện tử, vì cửa hàng trước giờ chỉ bán hàng trực tiếp tại cửa hàng nên bây giờ anh ấy muốn mở rộng mô hình kinh doanh là bán hàng online.
 ## Tổng quan
 ### Yêu cầu chung
 * xây dựng trang web mua bán các món hàng điện tử một cách dễ dàng thuận tiện
