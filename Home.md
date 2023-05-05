@@ -19,6 +19,7 @@
 
 ## Phân tích thiết kế
 ### User stories
+Sau đây là những yêu cầu của tôi về trang web
 * tôi mong muốn mình có thể đăng kí tài khoản để theo dõi đơn hàng của mình và nhận được các thông báo về những mặt hàng mình muốn.
 * tôi mông muốn mình có thể thêm sản phẩm vào giỏ hàng và mua hàng trực tuyến để dễ dàng mua những gì tôi cần.
 * tôi muốn có thể lọc sản phẩm theo danh mục, thương hiệu, giá cả và các thuộc tính khác để tìm sản phẩm phù hợp với nhu cầu và sở thích của mình.
