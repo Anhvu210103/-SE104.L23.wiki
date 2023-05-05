@@ -31,45 +31,45 @@ Sau đây là những yêu cầu của tôi về trang web
 * Với vai trò là người dùng, tôi muốn có thể duyệt sản phẩm đang được giảm giá hoặc có các khuyến mãi đặc biệt để tìm được các ưu đãi tốt trên trang web.
 * Phân tích quy trình nghiệp vụ
 Các nghiệp vụ:
-Khách hàng :
-Khách hàng duyệt những sản phần trên website, các sản phẩm được bố trí theo từng mục. Khi đã lựa chọn được sản phẩm thì khách hàng có thể click vào sản phẩm hoặc tên để xem thông tin chi tiết. Sau đó khách chàng có thể chọn nút “Mua Ngay” để đưa sản phẩm vào giỏ hàng của mình, giỏ hàng chỉ đơn giản là danh sách cả sản phẩm bao gồm những thông tin như mã sản phẩm, tên sản phẩm, đơn giá, số lượng, thành tiền.
-Các giỏ hàng cung cấp các tùy chọn như : xóa tất cả sản phẩm, xóa một sản phẩm, tiếp tục mua sản phẩm, cập nhật số lượng
-Sau khi khách hàng có các sản phẩm mong muốn, nhấn nút “ Đặt mua”. Trang đơn hàng gồm các thông tin về khách hàng ( họ tên, sđt, email, địa chỉ, …) thông tin về địa chỉ giao hàng ( địa chỉ, ngày giao,..) phương thức thanh toán ( trực tiếp, trực tuyến), thông tin về giỏ hàng ( thông tin sản phẩm đặt mua)
-Sau khi điền đầy đủ thông tin nhất nút “Đặt Hàng” để hoàn tất quá trình mua hàng
+### Khách hàng :
+*Khách hàng duyệt những sản phần trên website, các sản phẩm được bố trí theo từng mục. Khi đã lựa chọn được sản phẩm thì khách hàng có thể click vào sản phẩm hoặc tên để xem thông tin chi tiết. Sau đó khách chàng có thể chọn nút “Mua Ngay” để đưa sản phẩm vào giỏ hàng của mình, giỏ hàng chỉ đơn giản là danh sách cả sản phẩm bao gồm những thông tin như mã sản phẩm, tên sản phẩm, đơn giá, số lượng, thành tiền.
+* Các giỏ hàng cung cấp các tùy chọn như : xóa tất cả sản phẩm, xóa một sản phẩm, tiếp tục mua sản phẩm, cập nhật số lượng
+* Sau khi khách hàng có các sản phẩm mong muốn, nhấn nút “ Đặt mua”. Trang đơn hàng gồm các thông tin về khách hàng ( họ tên, sđt, email, địa chỉ, …) thông tin về địa chỉ giao hàng ( địa chỉ, ngày giao,..) phương thức thanh toán ( trực tiếp, trực tuyến), thông tin về giỏ hàng ( thông tin sản phẩm đặt mua)
+* Sau khi điền đầy đủ thông tin nhất nút “Đặt Hàng” để hoàn tất quá trình mua hàng
 Các dịch vụ hỗ trợ khách hàng thêm : phản hồi, tìm kiếm
-Admin :
-Người toàn quyền trong hệ thống, cung cấp giao diện quản lý thông tin của khách hàng, nhân viên bán hàng, trực tiếp điều phối cho quá trình buôn bán trang web diễn ra suôn sẻ
-Cần cung cấp thống kê doanh thu + số lượng sản phẩm để website có thể hoạt động một cách ổn định
-Nhân viên bán hàng :
-Cung cấp giao diện cho nhân viên bán hàng trực tiếp đăng bán các sản phẩm lên trang web, quản lý kiểm tra số lượng hàng tồn kho, quản lý các đơn đặt hàng và tiến hành giao hàng cho khách hàng, thống kê bán hàng theo chu kỳ theo yêu cầu của admin, phản hồi các ý kiến của khách hàng về sản phẩm và cải thiện
-Nhận lương từ admin theo số lượng sản phẩm bán được
-Yêu cầu hệ thống
-Yêu cầu chức năng :
-Guest User:
-Đăng ký tài khoản : Khi khách hàng muốn mua thì có thể thực hiện chức năng đăng ký để trở thành thành viên, tiến hành mua hàng
+### Admin :
+* Người toàn quyền trong hệ thống, cung cấp giao diện quản lý thông tin của khách hàng, nhân viên bán hàng, trực tiếp điều phối cho quá trình buôn bán trang web diễn ra suôn sẻ
+* Cần cung cấp thống kê doanh thu + số lượng sản phẩm để website có thể hoạt động một cách ổn định
+### Nhân viên bán hàng :
+* Cung cấp giao diện cho nhân viên bán hàng trực tiếp đăng bán các sản phẩm lên trang web, quản lý kiểm tra số lượng hàng tồn kho, quản lý các đơn đặt hàng và tiến hành giao hàng cho khách hàng, thống kê bán hàng theo chu kỳ theo yêu cầu của admin, phản hồi các ý kiến của khách hàng về sản phẩm và cải thiện
+* Nhận lương từ admin theo số lượng sản phẩm bán được
+## Yêu cầu hệ thống
+### Yêu cầu chức năng :
+### Guest User:
+* Đăng ký tài khoản : Khi khách hàng muốn mua thì có thể thực hiện chức năng đăng ký để trở thành thành viên, tiến hành mua hàng
 Xem các danh mục sản phẩm : Khi đăng nhập vào website thì hệ thống hiển thị các danh mục và sản phẩm, có thể click vào từng danh mục để xem rõ thông tin sản phẩm
-Tìm kiếm sản phẩm : Khi cần tìm kiếm một sản phẩm nào đó thì nhập thông tin sản phẩm vào ô tìm kiếm, các thông tin sản phẩm sẽ hiện rõ nếu tồn tại sản phẩm đó
-Xem thông tin sản phẩm : Khách hàng có thể click vào sản phẩm để xem thông tin chi tiết của sản phẩm
-Member User: Có tất cả chức năng của Guest User, bổ sung thêm các chức năng :
-Đăng nhập : Khách hàng có thể đăng nhập để có thể có thêm các chức năng để tiến hành mua hàng
-Xem/Update thông tin tài khoản : Khách hàng có thể cập nhật, thay đổi thông tin tài khoản nếu cần
-Đưa sản phẩm vào giỏ hàng : Sau khi tìm thấy sản phẩm phù hợp thì có thể đưa sản phẩm vào giỏ hàng tiến hành thanh toán và đặt hàng
-Cập nhật giỏ hàng : Khách hàng có thể thêm, xóa sản phẩm ở trong giỏ hàng
-Quản lý đơn đặt hàng : Khách hàng có thể xem tình trạng đơn hàng của mình, xem thống kê lịch sử đặt hàng
-Thanh toán đơn hàng : Khách hàng có thể chọn các phương thức thanh toán trực tuyến hoặc trực tuyến, trong quá trình thanh toán phải điền rõ các thông tin cá nhân để tiến hành giao hàng
-Phản hồi, bảo hành sản phẩm : Khách hàng có thể để lại các feedback sản phẩm ở danh mục sản phẩm
-Nhân viên bán hàng: Có tất cả chức năng của User, bổ sung thêm các chức năng
-Thêm/Xóa/Cập nhật thông tin sản phẩm : Nhân viên đăng nhập hệ thống riêng dành cho các nhân viên bán hàng, thực hiện các thao tác thêm/xóa/cập nhật với đầy đủ thông tin sản phẩm
-Quản lý đơn đặt hàng : Kiểm tra số lượng đơn hàng, chốt đơn, giao, lịch sử đơn hàng bán được
-Phản hồi các thông tin liên quan đến sản phẩm đến khách hàng : Nhân viên trực tiếp phản hồi các thông tin từng sản phẩm nếu có feedback từ khách hàng ở mục chi tiết sản phẩm
-Admin : Toàn quyền trong hệ thống
-Xem thống kê doanh thu : Admin sẽ đăng nhập trên hệ thống riêng, nắm bắt các hoạt động trên trang web, xem được chi tiết trong kê doanh thu theo từng khoảng thời gian
-Quản lý thông tin nhân viên bán hàng/User : Admin có thể trực tiếp nắm bắt các thông tin nhân viên và user, thực hiện tuyển nhân viên để cho trang web có thể được quản lý hiệu quả
-Kiểm tra số lượng sản phẩm tồn kho : Admin nắm bắt được tình trạng số lượng sản phẩm để trang web có thể hoạt động một cách ổn định không bị gặp các tình trạng thiếu hụt sản phẩm hay các vấn đề liên quan khác
-Yêu cầu phi chức năng :
+* Tìm kiếm sản phẩm : Khi cần tìm kiếm một sản phẩm nào đó thì nhập thông tin sản phẩm vào ô tìm kiếm, các thông tin sản phẩm sẽ hiện rõ nếu tồn tại sản phẩm đó
+* Xem thông tin sản phẩm : Khách hàng có thể click vào sản phẩm để xem thông tin chi tiết của sản phẩm
+### Member User: Có tất cả chức năng của Guest User, bổ sung thêm các chức năng :
+* Đăng nhập : Khách hàng có thể đăng nhập để có thể có thêm các chức năng để tiến hành mua hàng
+* Xem/Update thông tin tài khoản : Khách hàng có thể cập nhật, thay đổi thông tin tài khoản nếu cần
+* Đưa sản phẩm vào giỏ hàng : Sau khi tìm thấy sản phẩm phù hợp thì có thể đưa sản phẩm vào giỏ hàng tiến hành thanh toán và đặt hàng
+* Cập nhật giỏ hàng : Khách hàng có thể thêm, xóa sản phẩm ở trong giỏ hàng
+* Quản lý đơn đặt hàng : Khách hàng có thể xem tình trạng đơn hàng của mình, xem thống kê lịch sử đặt hàng
+* Thanh toán đơn hàng : Khách hàng có thể chọn các phương thức thanh toán trực tuyến hoặc trực tuyến, trong quá trình thanh toán phải điền rõ các thông tin cá nhân để tiến hành giao hàng
+* Phản hồi, bảo hành sản phẩm : Khách hàng có thể để lại các feedback sản phẩm ở danh mục sản phẩm
+### Nhân viên bán hàng: Có tất cả chức năng của User, bổ sung thêm các chức năng
+* Thêm/Xóa/Cập nhật thông tin sản phẩm : Nhân viên đăng nhập hệ thống riêng dành cho các nhân viên bán hàng, thực hiện các thao tác thêm/xóa/cập nhật với đầy đủ thông tin sản phẩm
+* Quản lý đơn đặt hàng : Kiểm tra số lượng đơn hàng, chốt đơn, giao, lịch sử đơn hàng bán được
+* Phản hồi các thông tin liên quan đến sản phẩm đến khách hàng : Nhân viên trực tiếp phản hồi các thông tin từng sản phẩm nếu có feedback từ khách hàng ở mục chi tiết sản phẩm
+### Admin : Toàn quyền trong hệ thống
+* Xem thống kê doanh thu : Admin sẽ đăng nhập trên hệ thống riêng, nắm bắt các hoạt động trên trang web, xem được chi tiết trong kê doanh thu theo từng khoảng thời gian
+* Quản lý thông tin nhân viên bán hàng/User : Admin có thể trực tiếp nắm bắt các thông tin nhân viên và user, thực hiện tuyển nhân viên để cho trang web có thể được quản lý hiệu quả
+* Kiểm tra số lượng sản phẩm tồn kho : Admin nắm bắt được tình trạng số lượng sản phẩm để trang web có thể hoạt động một cách ổn định không bị gặp các tình trạng thiếu hụt sản phẩm hay các vấn đề liên quan khác
+### Yêu cầu phi chức năng :
 
-Cần xây dựng một hệ thống với giao diện đẹp, dễ nhìn, dễ thao tác, tốc độ xử lý nhanh, chính xác. CSDL phải được đảm bảo khi hệ thống hoạt động, bảo mật thông tin khách hàng
-Mô hình use case
+* Cần xây dựng một hệ thống với giao diện đẹp, dễ nhìn, dễ thao tác, tốc độ xử lý nhanh, chính xác. CSDL phải được đảm bảo khi hệ thống hoạt động, bảo mật thông tin khách hàng
+* Mô hình use case
 
 Phạm vi
 Phạm vi của đề tài sẽ tập trung vào:
