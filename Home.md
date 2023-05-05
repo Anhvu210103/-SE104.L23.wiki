@@ -19,17 +19,15 @@ anh khách hàng của chúng tôi vừa được bố cho quản lí một cử
 
 ## Phân tích thiết kế
 ### User stories
-Sau đây là những yêu cầu của tôi về trang web
-* tôi mong muốn mình có thể đăng kí tài khoản để theo dõi đơn hàng của mình và nhận được các thông báo về những mặt hàng mình muốn.
-* tôi mông muốn mình có thể thêm sản phẩm vào giỏ hàng và mua hàng trực tuyến để dễ dàng mua những gì tôi cần.
-* tôi muốn có thể lọc sản phẩm theo danh mục, thương hiệu, giá cả và các thuộc tính khác để tìm sản phẩm phù hợp với nhu cầu và sở thích của mình.
-* tôi muốn có thể đọc đánh giá và xếp hạng sản phẩm để có thể đưa ra quyết định mua hàng thông minh.
-* tôi muốn có thể theo dõi trạng thái đơn hàng của mình và nhận thông báo về cập nhật giao hàng để biết khi nào nhận hàng.
-* tôi muốn có thể lưu thông tin thanh toán và giao hàng để sử dụng cho các đơn hàng sau và thanh toán nhanh chóng và dễ dàng hơn.
-* Với vai trò là người dùng, tôi muốn có thể truy cập trang web từ điện thoại để có thể tìm kiếm và mua hàng thuận tiện hơn.
-* Với vai trò là người dùng, tôi muốn có thể dễ dàng liên hệ với dịch vụ khách hàng thông qua trang web nếu tôi có bất kỳ câu hỏi hoặc thắc mắc nào về đơn hàng của mình.
-* Với vai trò là người dùng, tôi muốn có thể duyệt sản phẩm đang được giảm giá hoặc có các khuyến mãi đặc biệt để tìm được các ưu đãi tốt trên trang web.
-* Phân tích quy trình nghiệp vụ
+Sau đây là những yêu cầu của ông chủ về trang web:
+* tôi mong muốn mình có thể mua và đặt hàng tới nới mình muốn nhận với các hình thức thanh toán như là chuyển khoản qua ngân hàng, momo,zalpay,..
+* tôi mong muốn mình có thể đăng kí tài khoản để theo dõi đơn hàng của mình và nhận được các thông báo về những mặt hàng mình muốn hay những món đồ giảm giá mà tôi quan tâm.
+* tôi mong muốn mình có thể thêm sản phẩm vào giỏ hàng và mua hàng trực tuyến để dễ dàng mua những gì tôi cần.
+* để có thể thuận tiện cho việc chọn hàng, tôi mong muốn mình có thể lọc các món hàng với giá tiền, loại hàng và chức năng nhất định.
+* để có thể than phiền hay hỏi đáp về vấn đề mua hàng hay tham khảo các mặt hàng trên web tôi mong muốn có thể giao tiếp trực tiếp với các chuyên viên chăm sóc khách hàng một cách nhanh chóng trên trang web.
+* với vai trò là người quản lí tôi mong muốn mình có thể nhập chỉnh sửa thêm bớt các mặt hàng trên trang web.
+* với vai trò là người quản lí tôi mong muốn mình có thể 
+
 Các nghiệp vụ:
 
 
