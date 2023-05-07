@@ -28,8 +28,8 @@ Sau đây là những yêu cầu của ông chủ về trang web:
 * với vai trò là người quản lí tôi mong muốn mình có thể nhập chỉnh sửa thêm bớt các mặt hàng trên trang web.
 * với vai trò là người quản lí tôi mong muốn mình có thể 
 ### Phân tích quy trình nghiệp vụ
-###Các nghiệp vụ:
-###Khách hàng : 
+## Các nghiệp vụ:
+## Khách hàng : 
 * Khách hàng tìm kiếm những sản phẩm trên website , các sản phẩm được sắp xếp và bố trí theo từng mục . Khi đã lựa chọn được sản phẩm mình cầm tìm thì khách hàng sẽ nhấn vào sản phẩm để tham khảo thông tin chi tiết của sản phẩm gồm mã sản phẩm , tên sản phẩm , số lượng và đơn giá.
 * Khách hàng sẽ thêm nhưng sản phẩm mình đã chọn lựa vào giỏ hàng 
 * Khi cần thay đổi các sản phẩm trong giỏ hàng khác hàng có thể chỉnh sửa bằng các lựa chọn như : xóa sản phẩm , cập nhật số lượng 
