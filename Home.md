@@ -57,10 +57,15 @@ Sau đây là những yêu cầu của ông chủ về trang web:
 * Tím kiếm sản phẩm : Khi cần tìm kiếm sản phẩm có thể nhập tên sản phẩm vào phần tìm kiếm hoặc có thể lướt để tìm sản phẩm trong danh mục sản phẩm để lựa chọn đúng sản phẩm mình mong muốn
 * Xem thông tin sản phẩm : Khi đã tìm thấy sản phẩm khách hàng click tên hoặc ảnh sản phẩm để có thể xem được thông tin chi tiết của sản phẩm 
 * Xem danh mục sửa chữa : Để xem danh mục sửa chữa khách hàng click vô mục " Sửa Chữa " để thấy tất cả các lựa chọn nhằm phục vủ cho việc sửa chữa của khách hàng .
-### Member User : Nhận được tất cả chức năng của Guest Uer , bổ sung thêm những chức năng : 
+### Member User : Nhận được tất cả chức năng của Guest User , bổ sung thêm những chức năng : 
 * Đăng nhập tài khoản : Để tham gia mua hàng khi đã có tài khoản , khách hàng có thể ấn vào mục "Đăng nhập" để vào website 
-* Xem/Update thông tin tài khoản : Khách hàng có thể xem được thông tin và có thể thay đổi thông tin nếu cần 
-*  
+* Xem/Update thông tin tài khoản : Khách hàng có thể xem được thông tin và có thể thay đổi thông tin như là mật khẩu, ngày sinh, địa chỉ giao hàng nếu cần
+* Kiểm tra lịch sử đơn hàng, theo dõi quá trình vẫn chuyển của đơn hàng hiện đang di chuyển
+* Nhận thông về các sản phẩm mình quan tâm, qua đó cá nhân hóa các thông báo về ưu đãi, sản phẩm mới được ra
+* ngày sinh nhật mua hàng tại cửa hàng sẽ được giảm 10%
+*
+### Manager: Nhận được tất chức năng của Member User
+*
  
 
 
