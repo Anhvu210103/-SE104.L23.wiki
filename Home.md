@@ -63,7 +63,6 @@ Sau đây là những yêu cầu của ông chủ về trang web:
 * Kiểm tra lịch sử đơn hàng, theo dõi quá trình vẫn chuyển của đơn hàng hiện đang di chuyển
 * Nhận thông về các sản phẩm mình quan tâm, qua đó cá nhân hóa các thông báo về ưu đãi, sản phẩm mới được ra
 * Ngày sinh nhật mua hàng tại cửa hàng sẽ được giảm 10%
-*
 ### Manager: Nhận được tất chức năng của Member User
 * Thêm, xóa, cập nhập thông tin sản phẩm: Có tài khoản đăng nhập riêng dành cho manager.
 * Quản lý đơn hàng: Kiểm tra số lượng đơn hàng, chốt đơn, giao, lịch sử đơn hàng bán được.
@@ -71,10 +70,7 @@ Sau đây là những yêu cầu của ông chủ về trang web:
 * Xem thống kê doanh thu: Tài khoản riêng, xem được doanh thu từng sản phẩm cũng như tổng thể.
 * Quản lý thông tin nhân viên: Bao gồm các thông tin cơ bản về nhân viên, chức vụ, các ca trong ngày, lương thưởng.
 * Quản lý kho: Xem được số lượng hàng còn trong kho, thời gian nhập từng lô hàng.
-### Yêu cầu phi chức năng: 
-* Xây dựng hệ thống giao diện đẹp, đơn giản, dễ thao tác, xử lý nhanh, chính xác. 
-* Bảo mật thông tin khách hàng.
-## Mô hình Use Case
+
 
  
 
