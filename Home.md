@@ -1,8 +1,57 @@
-# Xây đựng trang web bán đồ điện tử 
+# **Xây dựng trang web bán đồ điện tử**
 ## Thành viên 
-### 1. Phạm Anh Vũ
-### 2. Lê Quốc Trung
-### 3. Nguyễn Trọng Doanh
+1. Phạm Anh Vũ
+2. Lê Quốc Trung
+3. Nguyễn Trọng Doanh
+## 1. Giới thiệu
+### 1.1 Mục tiêu
+Mô tả chi tiết các tính năng của hệ thống bán hàng online. Giúp các lập trình viên dự án, khách hàng của dự án rõ hơn về sản phẩm.
+### 1.2 Phạm vi phần mềm
+### 1.3 Các thuật ngữ
+* User: Khách hàng sử dụng website cho mục đích mua sắm.
+* *User: Khách hàng có tài khoản tại website của cửa hàng.
+* Use cases: Trường hợp sử dụng tính năng.
+* User Stories: nhu cầu của khách hàng phần mềm.
+## 2. Mô tả chung
+### 2.1 Mô tả hệ thống
+Hệ thống bao gồm 3 đối tượng truy cập vào hệ thống: User, nhân viên làm tại cửa hàng, chủ cửa hàng. User sẽ là người truy cập vào hệ thống bán hàng thông qua website của cửa hàng. Nhân viên và chủ cửa hàng sẽ truy cập vào hệ thống bán hàng.
+_Hình ảnh mô tả trực quan quyền và cách truy cập của các đối tượng_
+![doanh](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/57c07dc2-2b47-4727-9594-f96f3ad79835)
+### 2.2 User stories
+* Về website của cửa hàng dành cho khách hàng:  
++US1: Có một trang web trên mạng để bán hàng online cho khách hàng dễ tiếp cận hơn với cửa hàng.  
++US2: Trang web phải hiển thị các sản phẩm ở khi vào trang web để thu hút khách hàng.  
++US3: Phải có thông tin chi tiết các chức năng của sản phẩm khi click vào.  
++US4: Có chức năng tìm kiếm sản phẩm.  
++US5: Các sản phẩm phải hiện thị theo nhóm để dễ tìm kiếm sản phẩm.   
++US6: Có tính năng lưu trữ những thông tin mặt hàng mà khách hàng có nhu cầu mua trên website.  
++US7: Phải có chức năng tài khoản để tiện quản lý.  
++US8: Có trung tâm hỗ trợ khách online.  
++US13: Có tính năng tích điểm để giảm giá cho những khách hàng ủng hộ cửa hàng nhiều.  
++US14: Trang web phải có phần đánh giá sản phẩm của khách hàng.  
++US18: Có chức năng giỏ hàng để tiện thêm, xóa sản phẩm. 
++US19: Khi khách đặt hàng phải điền đầy đủ thông tin giao hàng, hình thức thanh toán.  
++US17: Các sản phẩm mà được chọn mua phải được tổng hợp lại hiện thị đầy đủ.  
+* Về hệ thống quản lý:  
++US9: 
++US10: Phải có chức năng thêm, xóa, chỉnh sửa sản phẩm.  
++US11: Tính năng thống kê doanh thu của từng sản phẩm.  
++US12: 
++US15: Có hệ thống quản lý nhân viên làm tại cửa hàng.  
++US16:  
+### 2.3 Môi trường hoạt động
+Hệ thống bán hàng online cơ bản được chia làm hai phần chính: website của cửa hàng, Hệ thống quản lý website cửa hàng. Website của cửa hàng sẽ là một trang web để users tiếp cận thông qua internet, về hệ thống quản lý website cửa hàng, đây sẽ là một ứng dụng trên máy tính để quản lý website.
+## 3. Các tính năng và yêu cầu của hệ thống
+| Tên tính năng | Mô tả                       | Các tính năng phụ | User stories đáp ứng | Quyền truy cập | Bình luận |
+| :------------ | :---------------------------| :---------------- | :------------------- | :------------- | :-------- | 
+| Danh mục sản phẩm | Chứa các sản phẩm bày bán tại cửa hàng | Sắp xếp theo giá, tên, hãng… | US2, US5 | Tất cả | n/a |
+| Đăng nhập, đăng ký | Nơi tạo tài khoản, đăng nhập tài khoản, tìm lại tài khoản. | Đăng nhập bằng tải khoản khách | US7 | Tất cả | n/a |
+| Chi tiết sản phẩm | Nơi hiển thị thông tin chi tiết của một sản phẩm nhất định. | n/a | US3 | Tất cả | n/a |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
+
 # Vấn đề thực tế
 Anh khách hàng của chúng tôi vừa được bố cho quản lí một cửa hàng bán đồ điện tử, vì cửa hàng trước giờ chỉ bán hàng trực tiếp tại cửa hàng nên bây giờ anh ấy muốn mở rộng mô hình kinh doanh là bán hàng online.
 ## Tổng quan
