@@ -7,6 +7,7 @@
 ### 1.1 Mục tiêu
 Mô tả chi tiết các tính năng của hệ thống bán hàng online. Giúp các lập trình viên dự án, khách hàng của dự án rõ hơn về sản phẩm.
 ### 1.2 Phạm vi phần mềm
+Hiện nay mạng xã hội phát triển mạnh. Dẫn đến việc bán hàng online rất dễ tiếp cận đến người tiêu dùng. Vậy nên các cửa hàng đều nên có một website để giúp việc kinh doanh trở nên thuật lợi hơn. Cũng như việc người mua tiếp cận, mua dùng sản phẩm một cách dễ dàng hơn.
 ### 1.3 Các thuật ngữ
 * User: Khách hàng sử dụng website cho mục đích mua sắm.
 * *User: Khách hàng có tài khoản tại website của cửa hàng.
@@ -36,9 +37,9 @@ _Hình ảnh mô tả trực quan quyền và cách truy cập của các đối
 +US9:  
 +US10: Phải có chức năng thêm, xóa, chỉnh sửa sản phẩm.  
 +US11: Tính năng thống kê doanh thu của từng sản phẩm.  
-+US12:   
++US12: Vì có quá nhiều người mua hàng nên cần một chức năng có thể tìm được những thông tin về khách hàng cũng như hàng đã mua.    
 +US15: Có hệ thống quản lý nhân viên làm tại cửa hàng.  
-+US16:  
++US16: Biết được món hàng đang trong tình trạng như thế nào (chuyển tới kho nào, tới tay người tiêu dùng,..)  
 ### 2.3 Môi trường hoạt động
 Hệ thống bán hàng online cơ bản được chia làm hai phần chính: website của cửa hàng, Hệ thống quản lý website cửa hàng. Website của cửa hàng sẽ là một trang web để users tiếp cận thông qua internet, về hệ thống quản lý website cửa hàng, đây sẽ là một ứng dụng trên máy tính để quản lý website.
 ## 3. Các tính năng và yêu cầu của hệ thống
