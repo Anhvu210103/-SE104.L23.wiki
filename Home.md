@@ -34,7 +34,7 @@ _Hình ảnh mô tả trực quan quyền và cách truy cập của các đối
 +US19: Khi khách đặt hàng phải điền đầy đủ thông tin giao hàng, hình thức thanh toán.  
 +US17: Các sản phẩm mà được chọn mua phải được tổng hợp lại hiện thị đầy đủ.  
 * Về hệ thống quản lý:  
-+US9:  
++US9: Có chỗ để quản lý website, để có thể thống kê, điều chỉnh cho phù hợp.  
 +US10: Phải có chức năng thêm, xóa, chỉnh sửa sản phẩm.  
 +US11: Tính năng thống kê doanh thu của từng sản phẩm.  
 +US12: Vì có quá nhiều người mua hàng nên cần một chức năng có thể tìm được những thông tin về khách hàng cũng như hàng đã mua.    
