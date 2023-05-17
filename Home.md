@@ -41,10 +41,10 @@ Hệ thống bao gồm 2 phần: Quản lý hệ thống bán hàng trên websit
 > _Chèn hình ảnh_
 
 2. Quản lý thông tin hệ thống:
-* Lưu trữ thông tin về các loại sản phẩm cửa hàng đang có (Tên sản phẩm, loại, số lượng còn lại,...)
-* Lưu trữ thông tin về nhân viên (Họ tên, số điện thoại, địa chỉ cư trú, chức vụ,..).
-* Lưu trữ thông tin về các khách hàng mua sản phẩm của cửa hàng (Họ tên, số điện thoại, các sản phẩm đã mua,...).
-* Lưu trữ thông tin về doanh thu của cửa hàng (Ngày, tháng, quý,...).
+ * Lưu trữ thông tin về các loại sản phẩm cửa hàng đang có (Tên sản phẩm, loại, số lượng còn lại,...)
+ * Lưu trữ thông tin về nhân viên (Họ tên, số điện thoại, địa chỉ cư trú, chức vụ,..).
+ * Lưu trữ thông tin về các khách hàng mua sản phẩm của cửa hàng (Họ tên, số điện thoại, các sản phẩm đã mua,...).
+ * Lưu trữ thông tin về doanh thu của cửa hàng (Ngày, tháng, quý,...).
 
 ### 2.3 Yêu cầu phi chức năng
 Dung lượng website vừa phải, thiết kế đơn giản, dễ sử dụng, tốc độ nhanh. Hệ thống thông tin phải được bảo mật. Cơ sở dữ liệu phải được đảm bảo khi hệ thống đang hoạt động.Khi người dùng thực hiện việc đăng nhập vào hệ thống phải thông qua các bước sau: nhập tên đăng nhập và mật khẩu. Nếu khách hàng lần đầu tiên tham gia mua hàng thì yêu cầu đăng ký khách hàng và khách hàng đó được gán một mã số riêng biệt. Khi đăng ký khách hàng cần điền đầy đủ thông tin đăng nhập gồm Email, mật khẩu và nhập lại mật khẩu ngoài ra cần phải cho biết thêm thông tin về địa chỉ và số điện thoại.
@@ -70,7 +70,7 @@ Dung lượng website vừa phải, thiết kế đơn giản, dễ sử dụng,
 +US16: Có hệ thống quản lý số lượng sản phẩm còn lại trong kho.
 ### 2.4 Môi trường hoạt động
 Hệ thống bán hàng online cơ bản được chia làm hai phần chính: website của cửa hàng, Hệ thống quản lý website cửa hàng. Website của cửa hàng sẽ là một trang web để users tiếp cận thông qua internet, về hệ thống quản lý website cửa hàng, đây sẽ là một ứng dụng trên máy tính để quản lý website.
-## 3. Các tính năng của hệ thống<br>
+## 3. Các tính năng của hệ thống và yêu cầu tính năng<br>
 _Bảng tóm gọn các tính năng_
 | Tên tính năng | Mô tả | Các tính năng phụ | User stories đáp ứng | Quyền truy cập | Bình luận |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -89,6 +89,76 @@ _Bảng tóm gọn các tính năng_
 |Theo dõi đơn|Giúp xem tình trạng của các đơn hàng đã được đặt|Trạng thái đơn hàng|US15|Nhân viên, chủ cửa hàng||
 |Quản lý users|Giúp tìm kiếm, thống kê các tài khoản được đăng ký tại cửa hàng||US13|Chủ cửa hàng||
 |Quản lý kho|Thống kê số lượng sản phẩm còn lại trong kho||US16|Chủ cửa hàng||
+
+### 3.1 Danh mục sản phẩm
+1. Mô tả  
+Là nơi sẽ hiển thị tất cả các sản phẩm của cửa hàng, các sản phẩm sẽ được hiển thị theo từng nhóm khác nhau. Các sản phẩm được hiển thị sẽ bao gồm các thông tin cơ bản như: Hình ảnh, tên sản phẩm, giá cả,...
+
+2. Tiếp cận/ use case  
+Tiếp cận: Khi users vào trang chủ của cửa hàng.  
+Use case: Khi vào trang chủ của cửa hàng, lướt xuống sẽ tìm thấy danh sách các sản phẩm.  
+
+3. Yêu cầu của tính năng  
+   YC1: Có thể thao tác với các ưu đãi, giảm giá đi cùng trên các sản phẩm trong danh sách.	  
+   YC2: Chứa các thông tin cơ bản:
+          + Hình ảnh
+	  + Tên
+	  + Hãng sản xuất
+	  + Giá tiền
+	  + Ưu đãi (nếu có)
+
+   YC3: Có tính năng bộ lọc: lọc theo hãng, giá tiền,…
+4. Quyền truy cập  
+(Tất cả) Đây là tính năng mà ai cũng có thể truy cập để sử dụng.
+
+### 3.2	Đăng nhập, đăng ký
+1. Mô tả  
+Là nơi giúp users đăng nhập tài khoản của cá nhân, dùng để lưu trữ các đơn hàng, nhận các khuyến mãi. Hoặc cũng có thể là nơi để đăng ký một tài khoản mới, bắt đầu một hành trình mua hàng khác.
+
+2. Tiếp cận/ use case  
+   Tiếp cận: khi ở trang chủ, có hai trường hợp:
+     + Tài khoản khách: ấn vào nút đăng nhập/ đăng ký để mở trang đăng nhập/ đăng ký, đó là nơi có tính năng đăng nhập, đăng ký tài khoản.
+     + Đã đăng nhập tài khoản cá nhân: ấn vào mục cá nhân, chọn mục đăng xuất để mở trang đăng nhập/ đăng ký.
+
+   Use case: Sau khi đăng ký tài khoản, có thể nhập tài khoản và mật khẩu vừa đăng ký để đăng nhập vào trang web. Sau khi đăng nhập vào trang web có thể ấn mua hàng ở trang chi tiết sản phẩm, từ đó sản phẩm sẽ được thêm vào trang giỏ hàng (các trang/ tính năng điều hướng được đề cập sẽ nhắc đến ở mục sau).
+
+3. Yêu cầu tính năng  
+YC1:  có thể cho phép users đăng nhập bằng tài khoản khách.
+
+4. Phân quyền truy cập:  
+(Tất cả) Đây là tính năng mà ai cũng có thể truy cập để sử dụng
+
+### 3.3	Chi tiết sản phẩm
+1. Mô tả  
+Là nơi hiển thị chi tiết của một sản phẩm nào đó trên website cửa hàng.
+
+2. Tiếp cận/ use case  
+Tiếp cận: khi ấn vào một sản phẩm nào đó trong danh sách sản phẩm có trên trang chủ website.  
+Use case: Sau khi tìm kiếm ra được sản phẩm có vẻ hợp với bản thân, users có thể ấn vào sản phẩm đó để được điều hướng sang một trang khác, trang này sẽ hiển thị chi tiết sản phẩm mà users đó vừa ấn vào.
+
+3. Yêu cầu tính năng
+
+4. Phân quyền truy cập:  
+(Tất cả) Đây là tính năng mà ai cũng có thể truy cập để sử dụng.
+
+### 3.4	Tìm kiếm
+1. Mô tả  
+Đây là nơi giúp users tìm kiếm các sản phẩm mình cần bằng tên sản phẩm, hãng sản xuất. Đồng thời cũng cung cấp một số tính năng phụ để giúp việc tìm kiếm dễ dàng hơn.
+
+2. Tiếp cận/ use case  
+Tiếp cận: sẽ có một thanh tìm kiếm được ghim ở một số trang của cửa hàng để users có thể ấn vào tìm kiếm sản phẩm.  
+Use case: Khi ở trang chủ, users muốn tìm kiếm một sản phẩm nào đó thì có thể ấn vào thanh tìm kiếm, rồi nhập tên của nó vào. Khi ấn nút tìm kiếm thì sẽ được điều hướng đến một trang khác hiển thị các kết quả tìm được.
+
+3. Yêu cầu tính năng  
+YC1: có tính năng bộ lọc (lọc theo giá tiền, hãng sx, loại thiết bị…)
+
+4. Phân quyền truy cập:  
+(Tất cả) Đây là tính năng mà ai cũng có thể truy cập để sử dụng.
+
+
+
+
+
 
 
 
