@@ -27,8 +27,8 @@ Website bán hàng online sẽ giúp cho việc khách hàng thanh toán, tìm s
 
 
 ### 2.1 Mô tả hệ thống
-Hệ thống bao gồm 3 đối tượng truy cập vào hệ thống: User, nhân viên làm việc tại cửa hàng, chủ quản lý cửa hàng. User sẽ là người truy cập vào hệ thống bán hàng thông qua website của cửa hàng. Nhân viên và chủ cửa hàng sẽ truy cập vào hệ thống bán hàng.
-_Hình ảnh mô tả trực quan quyền và cách truy cập của các đối tượng_
+Hệ thống bao gồm 3 đối tượng truy cập vào hệ thống: User, nhân viên làm việc tại cửa hàng, chủ quản lý cửa hàng. User sẽ là người truy cập vào hệ thống bán hàng thông qua website của cửa hàng. Nhân viên và chủ cửa hàng sẽ truy cập vào hệ thống bán hàng.  
+_Hình ảnh mô tả trực quan quyền và cách truy cập của các đối tượng_  
 ![doanh](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/57c07dc2-2b47-4727-9594-f96f3ad79835)
 
 ### 2.2 Yêu cầu chung của hệ thống
@@ -70,7 +70,8 @@ Dung lượng website vừa phải, thiết kế đơn giản, dễ sử dụng,
 +US16: Có hệ thống quản lý số lượng sản phẩm còn lại trong kho.
 ### 2.4 Môi trường hoạt động
 Hệ thống bán hàng online cơ bản được chia làm hai phần chính: website của cửa hàng, Hệ thống quản lý website cửa hàng. Website của cửa hàng sẽ là một trang web để users tiếp cận thông qua internet, về hệ thống quản lý website cửa hàng, đây sẽ là một ứng dụng trên máy tính để quản lý website.
-## 3. Các tính năng và yêu cầu của hệ thống
+## 3. Các tính năng của hệ thống<br>
+_Bảng tóm gọn các tính năng_
 | Tên tính năng | Mô tả | Các tính năng phụ | User stories đáp ứng | Quyền truy cập | Bình luận |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Danh mục sản phẩm | Chứa các sản phẩm bày bán tại cửa hàng | Sắp xếp theo giá, tên, hãng,… | US1 | Tất cả |  |
