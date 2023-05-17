@@ -77,7 +77,7 @@ Hệ thống bán hàng online cơ bản được chia làm hai phần chính: w
 | Đăng nhập, đăng ký | Nơi tạo tài khoản, đăng nhập tài khoản, tìm lại tài khoản | Đăng nhập bằng tải khoản khách | US4 | Tất cả |  |
 | Chi tiết sản phẩm | Nơi hiển thị thông tin chi tiết của một sản phẩm nhất định |  | US2 | Tất cả |  |
 | Tìm kiếm | Nơi tìm kiếm các sản phẩm | Bộ lọc | US3 | Tất cả | Tìm kiếm theo tên, hãng,… |
-| Giỏ hàng | Chứa các sản phẩm được khách hàng chọn để mua | Sắp xếp theo danh sách | US8 US10 | Khách hàng |  |
+| Giỏ hàng | Chứa các sản phẩm được khách hàng chọn để mua | Sắp xếp theo danh sách | US8, US10 | Khách hàng |  |
 | Thanh toán | Nơi điền thông tin giao hàng, xác nhận thanh toán | Điền thông tin, lựa chọn phương thức thanh toán | US9 | khách hàng |  |
 | Ưu đãi | Ưu đãi sẽ ảnh hưởng đến giá tiền của sản phẩm | Rank | US6 | Users nhất định |  |
 | Trợ giúp/ trao đổi | Giúp trao đổi thông tin với cửa hàng| - Danh mục câu hỏi có sẵn<br>- Trao đổi trực tiếp<br>- Hướng dẫn dùng web | US5 | Tất cả | |
@@ -87,7 +87,7 @@ Hệ thống bán hàng online cơ bản được chia làm hai phần chính: w
 |Thống kê/Doanh thu|Giúp tính toán các khoản thu chi, từ đó tính toán được danh thu của cửa hàng|Các sản phẩm bán ra nhiều nhất|US12|Chủ cửa hàng|Các thông tin bao gồm:<br>- Doanh thu theo tháng <br>- Doanh số bán được|
 |Theo dõi đơn|Giúp xem tình trạng của các đơn hàng đã được đặt|Trạng thái đơn hàng|US15|Nhân viên, chủ cửa hàng||
 |Quản lý users|Giúp tìm kiếm, thống kê các tài khoản được đăng ký tại cửa hàng||US13|Chủ cửa hàng||
-|Quản lý kho|Thống kê số lượng sản phẩm còn lại trong kho||US16|Nhân viên, chủ cửa hàng||
+|Quản lý kho|Thống kê số lượng sản phẩm còn lại trong kho||US16|Chủ cửa hàng||
 
 
 
