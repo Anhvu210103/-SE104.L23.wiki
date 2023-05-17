@@ -46,7 +46,10 @@ Hệ thống bao gồm 2 phần: Quản lý hệ thống bán hàng trên websit
 * Lưu trữ thông tin về các khách hàng mua sản phẩm của cửa hàng (Họ tên, số điện thoại, các sản phẩm đã mua,...).
 * Lưu trữ thông tin về doanh thu của cửa hàng (Ngày, tháng, quý,...).
 
-### 2.3 User stories
+### 2.3 Yêu cầu phi chức năng
+Dung lượng website vừa phải, thiết kế đơn giản, dễ sử dụng, tốc độ nhanh. Hệ thống thông tin phải được bảo mật. Cơ sở dữ liệu phải được đảm bảo khi hệ thống đang hoạt động.Khi người dùng thực hiện việc đăng nhập vào hệ thống phải thông qua các bước sau: nhập tên đăng nhập và mật khẩu. Nếu khách hàng lần đầu tiên tham gia mua hàng thì yêu cầu đăng ký khách hàng và khách hàng đó được gán một mã số riêng biệt. Khi đăng ký khách hàng cần điền đầy đủ thông tin đăng nhập gồm Email, mật khẩu và nhập lại mật khẩu ngoài ra cần phải cho biết thêm thông tin về địa chỉ và số điện thoại.
+
+### 2.4 User stories
 * Về website của cửa hàng dành cho khách hàng:  
 +US1: Trang web phải hiện sản phẩm theo từng nhóm có liên quan với nhau để khách hàng dễ dàng tìm kiếm.    
 +US2: Phải có thông tin chi tiết của sản phẩm khi click vào hình sản phẩm.    
@@ -65,7 +68,7 @@ Hệ thống bao gồm 2 phần: Quản lý hệ thống bán hàng trên websit
 +US14: Có hệ thống quản lý nhân viên làm tại cửa hàng.  
 +US15: Biết được tình trạng của món hàng khi bán (đang ship, đã thanh toán,...).  
 +US16: Có hệ thống quản lý số lượng sản phẩm còn lại trong kho.
-### 2.3 Môi trường hoạt động
+### 2.4 Môi trường hoạt động
 Hệ thống bán hàng online cơ bản được chia làm hai phần chính: website của cửa hàng, Hệ thống quản lý website cửa hàng. Website của cửa hàng sẽ là một trang web để users tiếp cận thông qua internet, về hệ thống quản lý website cửa hàng, đây sẽ là một ứng dụng trên máy tính để quản lý website.
 ## 3. Các tính năng và yêu cầu của hệ thống
 | Tên tính năng | Mô tả | Các tính năng phụ | User stories đáp ứng | Quyền truy cập | Bình luận |
