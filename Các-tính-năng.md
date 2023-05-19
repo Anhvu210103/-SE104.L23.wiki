@@ -4,24 +4,20 @@
 Thanh tìm kiếm giúp khách hàng tìm sản phẩm mong muốn, có bộ lọc để có thể dễ dàng lọc ra những sản phẩm cùng hãng, trong giá tiền mong muốn có chức năng gì, có linh kiện gì, bảo hành như thế nào,...
 *User stories tương ứng : 
 ## 1.2 Danh mục sản phẩm
-dùng hiển thị tất cả các sản phẩm của cửa hàng, các sản phẩm sẽ được hiển thị theo từng danh mục khác nhau, tùy thuộc vào tính năng của chúng. các danh mục được hiển thị là :
-![image](https://github.com/Anhvu210103/-SE104.L23/assets/93437162/379b3415-1fd6-47b7-8e56-70d4287456f9)
-3.1.3 	Yêu cầu của tính năng
-YC1: Có thể thao tác với các ưu đãi, giảm giá đi cùng trên các sản phẩm trong danh sách	
-YC2: Chứa các thông tin cơ bản:
-	+ Hình ảnh
-	+ Tên
-	+ Hãng sản xuất
-	+ Giá tiền
-	+ Ưu đãi (nếu có)
-YC3: Có tính năng bộ lọc: lọc theo hãng, giá tiền, …
-
+dùng hiển thị tất cả các sản phẩm của cửa hàng, các sản phẩm sẽ được hiển thị theo từng danh mục khác nhau :
++ thiết bị âm thanh
++ thiết bị chơi game
++ điện thoại
++ hệ thống an ninh nhà cửa
++ Máy chiếu phim mini
++ TVs
++ Máy tính
++ Linh kiện điện tử
++ Đồ văn phòng
++ Đồ gia dụng
 3.1.4 	User stories tương ứng:
-US2, US5
-
-3.1.5 	Quyền truy cập:
-		(tất cả) Đây là tính năng mà ai cũng có thể truy cập để sử dụng
-Đăng nhập, đăng ký
+-Còn thiếu-
+## Đăng nhập, đăng ký
 3.2.1 	Mô tả
 Là nơi giúp users đăng nhập tài khoản của cá nhân, dùng để lưu trữ các đơn hàng, nhận các khuyến mãi. Hoặc cũng có thể là nơi để đăng ký một tài khoản mới, bắt đầu một hành trình mua hàng khác.
 
