@@ -13,8 +13,12 @@ Mục đích của tài liệu này là đê cung cấp mô tả chi tiết về
 
 ### 1.2 Phạm vi phần mềm
 Website bán hàng online sẽ giúp cho việc khách hàng thanh toán, tìm sản phẩm, tìm hiểu về sản phẩm,... dễ dàng hơn, tiện lợi hơn, tiết kiệm thời gian hơn. Đồng thời cũng giúp cho người quản lý dễ dàng trong việc thống kế, kiểm soát doanh thu của cửa hàng cũng như là nhân viên.
+### 1.3 Yêu cầu chung
+* Xây dựng trang web mua bán các món hàng điện tử một cách dễ dàng thuận tiện
+* Xây dựng trang web quản lí trang web bán hàng 
+* Tìm hiểu và tham kháo cách tạo một trang web bán hàng
 
-### 1.3 Các thuật ngữ
+### 1.4 Các thuật ngữ
 |   Thuật ngữ  |      Định nghĩa       |                         Giải thích                       | 
 | :----------- | :-------------------- | :------------------------------------------------------- | 
 | User         | Người dùng            | Khách hàng sử dụng website cho mục đích mua sắm          |
@@ -25,13 +29,18 @@ Website bán hàng online sẽ giúp cho việc khách hàng thanh toán, tìm s
 
 ## <br>2. Mô tả chung
 
-
-### 2.1 Mô tả hệ thống
+### 2.1 Mục tiêu phần mềm
+* Hiểu biết hình thức kinh doanh trên sàn thương mại điện tử
+* Hiểu biết về các giải pháp xây dựng một website thương mại điện tử
+* Xây dựng một website mang lại thuận tiện cho người dùng, tiết kiệm thời gian khi có nhu cầu mua một sản phẩm
+* Xây dựng Website giúp cho nhân viên quản lý thông tin một cách trực quan, thuận tiện
+* Đối tượng người dùng: Phục vụ cho tất cả mọi người có nhu cầu mua sắm các sản phẩm thể thao
+### 2.2 Mô tả hệ thống
 Hệ thống bao gồm 3 đối tượng truy cập vào hệ thống: User, nhân viên làm việc tại cửa hàng, chủ quản lý cửa hàng. User sẽ là người truy cập vào hệ thống bán hàng thông qua website của cửa hàng. Nhân viên và chủ cửa hàng sẽ truy cập vào hệ thống bán hàng.  
 _Hình ảnh mô tả trực quan quyền và cách truy cập của các đối tượng_  
 ![doanh](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/57c07dc2-2b47-4727-9594-f96f3ad79835)
 
-### 2.2 Yêu cầu chung của hệ thống
+### 2.3 Yêu cầu chung của hệ thống
 Hệ thống bao gồm 2 phần: Quản lý hệ thống bán hàng trên website và Quản lý thông tin hệ thống bao gồm: nhân viên, khách hàng, doanh thu của cửa hàng.
 1. Quản lý hệ thống bán hàng trên website: 
  * Hiển thị các sản phẩm cửa hàng có (tên sản phẩm, số lượng còn lại, loại, màu, giá,...).
