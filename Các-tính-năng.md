@@ -18,10 +18,8 @@ dùng hiển thị tất cả các sản phẩm của cửa hàng, các sản ph
 3.1.4 	User stories tương ứng:
 -Còn thiếu-
 ## Đăng nhập, đăng ký
-3.2.1 	Mô tả
-Là nơi giúp users đăng nhập tài khoản của cá nhân, dùng để lưu trữ các đơn hàng, nhận các khuyến mãi. Hoặc cũng có thể là nơi để đăng ký một tài khoản mới, bắt đầu một hành trình mua hàng khác.
-
-3.2.2 	Tiếp cận/ use case
+ * Mô tả: Là nơi giúp cho người dùng có thể tạo tài khoản thực hiện mua sắm hoặc để đăng nhập khi đã có tài khoản của riêng để tiếp cận và trải nghiệm quá trình mua sắm.
+Tiếp cận/ use case
 Tiếp cận: khi ở trang chủ, có hai trường hợp:
 + Tài khoản khách: ấn vào nút đăng nhập/ đăng ký để mở trang đăng nhập/ đăng ký, đó là nơi có tính năng đăng nhập, đăng ký tài khoản.
 + Đã đăng nhập tài khoản cá nhân: ấn vào mục cá nhân, chọn mục đăng xuất để mở trang đăng nhập/ đăng ký.
