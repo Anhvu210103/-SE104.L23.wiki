@@ -5,8 +5,7 @@ Thanh tìm kiếm giúp khách hàng tìm sản phẩm mong muốn, có bộ l�
 *User stories tương ứng : 
 ## 1.2 Danh mục sản
 * Danh mục sản phẩm
-* 3.1.1	Mô tả
-*Là nơi sẽ hiển thị tất cả các sản phẩm của cửa hàng, các sản phẩm sẽ được hiển thị theo từng danh mục khác nhau, tùy thuộc vào tính năng của chúng. Các sản phẩm được hiển thị sẽ bao gồm các thông tin cơ bản như: Hình ảnh, tên sản phẩm, giá cả, thông số nổi bật.
+3.1.1	Mô tả: Là nơi sẽ hiển thị tất cả các sản phẩm của cửa hàng, các sản phẩm sẽ được hiển thị theo từng danh mục khác nhau, tùy thuộc vào tính năng của chúng. Các sản phẩm được hiển thị sẽ bao gồm các thông tin cơ bản như: Hình ảnh, tên sản phẩm, giá cả, thông số nổi bật.
 3.1.2	Tiếp cận/ use case
 		Tiếp cận: Khi users vào trang chủ của cửa hàng.
 Use case: Khi vào trang chủ của cửa hàng, lướt xuống sẽ tìm thấy danh sách các sản phẩm.	
