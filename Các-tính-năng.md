@@ -1,25 +1,11 @@
 # 1. Tính năng dành cho khách 
 -mọi người đều có thể truy cập
 ## 1.1 Tìm kiếm
- Mô tả : Thanh tìm kiếm giúp khách hàng tìm sản phẩm mong muốn, có bộ lọc để có thể dễ dàng lọc ra những sản phẩm cùng hãng, trong giá tiền mong muốn có chức năng gì, có linh kiện gì, bảo hành như thế nào,...
-Yêu cầu tính năng : 
-YC1: Có đủ các thông tin mà khách hàng mong muốn khi tìm kiếm : tên sản phẩm , giá tiền , linh kiện .....
-YC2: Chứa các thông tin cơ bản
-   + Hình ảnh tổng quát sản phẩm 
-   + Tên sản phẩm 
-   + Hãng sản xuất 
-   + Giá tiền 
-
-*User stories tương ứng :  
-## 1.2 Danh mục sản
-* Danh mục sản phẩm
-
-3.1.1	Mô tả: Là nơi sẽ hiển thị tất cả các sản phẩm của cửa hàng, các sản phẩm sẽ được hiển thị theo từng danh mục khác nhau, tùy thuộc vào tính năng của chúng. Các sản phẩm được hiển thị sẽ bao gồm các thông tin cơ bản như: Hình ảnh, tên sản phẩm, giá cả, thông số nổi bật.
-
-3.1.2	Tiếp cận/ use case
-		Tiếp cận: Khi users vào trang chủ của cửa hàng.
-Use case: Khi vào trang chủ của cửa hàng, lướt xuống sẽ tìm thấy danh sách các sản phẩm.	
-			
+Thanh tìm kiếm giúp khách hàng tìm sản phẩm mong muốn, có bộ lọc để có thể dễ dàng lọc ra những sản phẩm cùng hãng, trong giá tiền mong muốn có chức năng gì, có linh kiện gì, bảo hành như thế nào,...
+*User stories tương ứng : 
+## 1.2 Danh mục sản phẩm
+dùng hiển thị tất cả các sản phẩm của cửa hàng, các sản phẩm sẽ được hiển thị theo từng danh mục khác nhau, tùy thuộc vào tính năng của chúng. các danh mục được hiển thị là :
+![image](https://github.com/Anhvu210103/-SE104.L23/assets/93437162/379b3415-1fd6-47b7-8e56-70d4287456f9)
 3.1.3 	Yêu cầu của tính năng
 YC1: Có thể thao tác với các ưu đãi, giảm giá đi cùng trên các sản phẩm trong danh sách	
 YC2: Chứa các thông tin cơ bản:
