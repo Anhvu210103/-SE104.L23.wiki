@@ -8,9 +8,9 @@
 ### Thông qua khảo sát, nhìn nhận thực tế và yêu cầu của khách hàng để thiết kế phần mềm đáp ứng những nhu cầu => đưa ra như 
 ## Giai đoạn 4: Lập trình
 ### Từ bản thiết kế để lập trình ra sản phẩm, trong giai đoạn này cần cả nhóm kiểm tra và thực hiện để có được phần mềm đúng với thiết kế hay có những điều chỉnh phù hợp với chương  
-Giai đoạn 5 - Tích hợp 
-Tích hợp tất cả các nguồn và môi trường là điều bắt buộc để tìm ra cách tạo một chương trình phần mềm một cách hiệu quả vì nó giúp tìm ra kịp thời có bao nhiêu vấn đề, xung đột và lỗi ở đó. Hầu hết các nhóm, đặc biệt là những nhóm nhanh nhẹn, sử dụng tích hợp liên tục. Các nhóm như vậy thực hiện các bài kiểm tra đơn vị, sử dụng biên dịch và kiểm tra tự động.
-Giai đoạn 6 - Kiểm chứng
-tìm hiểu xem có bất kỳ lỗi nào trong hệ thống hay không. Người kiểm thử viết các trường hợp kiểm thử và báo cáo lỗi cho nhà phát triển để sửa chúng, cũng giúp tìm ra cách xây dựng sản phẩm phần mềm hiệu quả nhất.
-Giai đoạn 7 - Hoàn thành
-Bản phát hành phần mềm đầu tiên sẽ được theo sau bởi các bản phát hành của các phiên bản tiếp theo của sản phẩm. Đây là giai đoạn phát triển cuối cùng cũng có thể được theo sau bởi bảo trì và hỗ trợ.
+## Giai đoạn 5 - Tích hợp 
+### Tích hợp tất cả các nguồn và môi trường là điều bắt buộc để tìm ra cách tạo một chương trình phần mềm một cách hiệu quả vì nó giúp tìm ra kịp thời có bao nhiêu vấn đề, xung đột và lỗi ở đó. Hầu hết các nhóm, đặc biệt là những nhóm nhanh nhẹn, sử dụng tích hợp liên tục. Các nhóm như vậy thực hiện các bài kiểm tra đơn vị, sử dụng biên dịch và kiểm tra tự động.
+## Giai đoạn 6 - Kiểm chứng
+### tìm hiểu xem có bất kỳ lỗi nào trong hệ thống hay không. Người kiểm thử viết các trường hợp kiểm thử và báo cáo lỗi cho nhà phát triển để sửa chúng, cũng giúp tìm ra cách xây dựng sản phẩm phần mềm hiệu quả nhất.
+## Giai đoạn 7 - Hoàn thành
+### Bản phát hành phần mềm đầu tiên sẽ được theo sau bởi các bản phát hành của các phiên bản tiếp theo của sản phẩm. Đây là giai đoạn phát triển cuối cùng cũng có thể được theo sau bởi bảo trì và hỗ trợ.
