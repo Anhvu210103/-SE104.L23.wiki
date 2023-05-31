@@ -1,8 +1,9 @@
 # Trang đăng nhập
 ## Yêu cầu
 - Tên đăng nhập, mật khẩu không được để trống
-- mật khẩu trên 8 kí tự, có đủ số, chữ và kí tự đặc biệt
+- Mật khẩu trên 8 kí tự, có đủ số, chữ và kí tự đặc biệt
 - Tên đăng nhập có 6 kí tự trở lên
+- Không có ký hiệu khoảng cách trong tên đăng nhập hay mật khẩu 
 ## Vấn đề
 Tên đăng nhập không được để trống -> Nhập tên đăng nhập
 Password không được để trống -> Mật khẩu không được để trống
@@ -11,7 +12,7 @@ chỉ một trong tên đăng nhập hoặc mật khẩu đúng -> tên đăng n
 # Trang đăng kí
 ## Yêu cầu
 - Tất cả các trường dữ liệu không được để trống
-- tên đăng nhập không chứa các kí tự đặc biệt chỉ dài từ 8 - 20 kí tự
+- tên đăng nhập không chứa các kí tự đặc biệt chỉ dài từ 8 - 20 kí tự, không có ký hiệu khoảng cách 
 - tên đăng nhập không trùng
 - mật khẩu trên 8 kí tự, có đủ số, chữ và kí tự đặc biệt
 - mật khẩu nhập lại phải trùng khớp với mậy khẩu trước đó.
