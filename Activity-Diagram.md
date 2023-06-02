@@ -1,7 +1,6 @@
 # 1. Login
 ![dangnhap](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/4e2e8cbe-cd5b-4507-a4cc-92caef5620a2)
 # 2. Quản lý khuyến mãi
-![quanlykhuyenmai](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/676a247f-571a-4e53-b47f-100cabdaad6f)
 ![quanlykhuyenmai](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/05a87fe6-eed1-4ada-84af-97ba83cb8c98)
 # 3. Quản lý sản phẩm
 ![quanlysanpham](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/d9904007-1da1-476e-9e96-590053961b97)
