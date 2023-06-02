@@ -12,6 +12,8 @@
 * Người làm chủ hệ thống, cung cấp nhưng giao diện trong việc quản lí thông tin khách hàng, nhân viên bán hàng và xử lí hệ thống bán hàng 
 * Cung cấp những sản phậm, thông tin sản phẩm ( đơn giá , các thông tin về số hiệu, nhãn hàng .....)
 * Thực hiện thống kê số lượng sản phẩm bán được ,số lượng sản phậm còn lại trong kho và tính toán doanh thu mỗi tháng 
+* Thêm xóa chính sửa các khuyến mãi được trình chiếu trên web
+* toàn quyền chỉnh sửa các hình ảnh, chi tiết về sản phẩm 
 ### Nhân viên bán hàng 
 * Được cấp phép bán hàng trên các trang web mạng xã hội như facebook ,zalo ,instagram,... và được thu lợi nhuận dựa trên những đơn hàng bán được.
 * Quản lí số lượng hàng hóa xuất , nhập để cập nhật cho admin thống kê , quản lí các đơn đặt hàng và tư vấn cho khách hàng qua các tin nhắn từ phần hỗ trợ nhận được , thống kê các phản ánh của khách hàng về sản phẩm để cập nhật cho admin để cải thiện mặt hàng 
