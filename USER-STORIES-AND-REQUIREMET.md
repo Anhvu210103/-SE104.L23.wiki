@@ -56,5 +56,78 @@
 14. Tạo tài khoản cá nhân 
 - Hệ thống cần cung cấp chức năng tạo tài khoản cá nhân và đăng nhập tài khoản khác hàng , cho phép quản lí thông tin cá nhân , đại chỉ giao hàng và xem lịch sử mua hàng
 - Người dùng có thể tạo tài khoản riêng để quản lý thông tin cá nhân và tiện lợi trong quá trình mua sắm
+## User stories và riquement cho admin website
+#User stories 
+- Là admin ,tôi mong muốn quản lí thông tin các nhân viên, kỹ thuật viên 
+- Là admin ,tôi mong muốn quản lí các danh mục sản phẩm 
+- Là admin ,tôi mong muốn quản lí thông tin các sản phẩm
+- Là admin ,tôi mong muốn quản lí thông tin những sửa chữa
+- Là admin ,tôi mong muốn quản lí giao diện của trang web
+- Là admin ,tôi mong muốn quản lí các báo cáo và xem được các thống kê về sản phẩm 
+- Là admin ,tôi mong muốn quản lí doan thu các sản phẩm 
+- Là admin ,tôi mong muốn quản lí tài khoản người dùng
+# Requirement
+1. Quản lí nhân viên và kỹ thuật viên 
+- Thêm xóa cập nhật thông tin nhân viên
+- Kiểm tra thông tin trình độ của các kỹ thuật viên để nhận việc
+- Giao ca cho từng nhân viên kỹ thuật viên
+- Trả lương cho nhân viên dựa trên ca làm việc
+- Trả lương cho kỹ thuật viên dựa trên mức độ những vật dụng sửa chữa lắp ráp
+2 Quản lí danh mục sản phẩm 
+- Thêm , xóa cập nhật các danh mục sản phẩm 
+#. Quản lí thông tin sản phẩm 
+- Thêm , cập nhật thông tin sản phẩm ( số lượng , khuyến mãi , đánh giá )
+4. Quản lí giao diện web site
+_ Chỉnh sửa và điều chỉnh website nhằm thu hút khách hàng
+5 Quản lí thông tin thống kê và báo cáo của sản phẩm 
+- Xem các thống kê đánh giá của sản phẩm 
+- Xem các đánh giá nhằm thực hiện điều chỉnh 
+- Thống kê và biểu đồ doanh thu
+6. Quản lí doanh thu
+- Xem được doanh thu của từng sản phẩm theo từng thời điẻm ( ngày tháng năm )
+7 Quản lí tài khoản người dùng
+- Xem được thông tin cá nhân của người dùng
+- Cập nhật tài khảo người dùng khi trục trặc
 ## User stories và requirements cho nhân viên bán hàng 
 # User stories
+- Là một nhân viên quản lý , tôi mong muốn có khả năng quản lý danh mục sản phẩm để cập nhật danh sách các sản phẩm có sẵn trên web
+- Là một nhân viên quản lý , tôi mong muốn có khả năng quản lí thông tin chi tiết từng sẳn phẩm để bổ sưng các mô tả , hình ảnh giá cả và các thông tin cần thiết khác
+- Là một nhân viên tôi mong muốn khả năng quản lí đơn hàng để xem thông tin chi tiết về những sản phẩm khách hàng lựa chọn
+- Là một nhân viên quản lý , tôi mong muốn có khả năng quản lý khách hàng về thông tin cá nhân , lịch sử mua hàng và chi tiết những đơn hàng
+- Là một nhân viên quản lý , tôi mong muốn có khả năng quản lí mã giảm giá và ưu đãi để tạo ra các chương trình khuyến mãi giảm giá
+- Là một nhân viên quản lý , tôi mong muốn khả năng quản lý hệ thống đánh giá và nhận xét từ khách hàng để đưa ra những sửa đổi tốt nhất cho web 
+- Là một nhân viên quản lý , tôi mong muốn có khả năng quản lý hệ thống thanh toán để kiểm tra trạng thái thanh toán và xử lí những yêu cầu liên quan đến thanh toán
+- Là một nhân viên quản lý , tôi mong muốn quản lý hệ thống vẫn chuyển nhằm thực hiện theo dõi và cập nhật trạng thái vận chuyên các đơn hàng
+# Requirement 
+1. Thực hiện quản lí sản phẩm 
+- Cấp quyền cho phép quản lí các sản phẩm
+- Cho phép thêm , sửa , xóa sản phẩm 
+- Quản lí thông tin sản  phậm bao gồm tên , mô tả , hình ảnh , giá cả và số lượng trong kho
+- Hỗ trợ tìm kiếm , kiểm tra các sản phấm theo danh mục
+2. Thực hiện quản lí đơn hàng 
+- Hiện thị thông tin danh sách đơn hàng với thông tin chi tiết như mã đơn hàng , thông tin khách hàng , sản phẩm , số lượng , giá cả , thông số 
+- Cho phép xác nhận cách đơn hàng cho khách hàng
+- Cập nhật tình trạng vận chuyển cho đơn hàng 
+- Tạo phiếu giao hàng và thông tin vận chuyển
+3. Quản lí thông tin khách hàng
+- Quảng lí các thôn tin cá nhân của khách hàng
+- Quản lí lịch sử mua hàng 
+- Hỗ trợ khách hàng qua các mục hỗ trợ bằng việc trả lời qua hỗ trợ online hay bằng email
+4. Tạo các chương trình khuyến mãi 
+- Thêm , sửa , xoá các chương trình khuyến mãi 
+- Xác định và chỉnh sửa thời gian áp dụng chương trình 
+- Quyết định mức độ giảm giá dựa trên yêu cầu của admin
+5. Quản lí các phản hồi
+- Thực hiện thống kê các bình luận và dánh giá sản phẩm từ khách hàng 
+- CHo phép phản hồi và xóa nhưng bình luận nhằm những mục đích xấu 
+- Khóa các tài khoản có mục đích nhằm tạo nhưng nền tảng xấu cho cửa hàng
+6. Quản lí hệ thống thanh toán 
+- Thực hiện thống kê các thông tin thanh toán 
+- Thêm , xóa và cập nhật những thông tin thanh toán 
+- Nhằm thống kê lợi nhuận cho mục đích bán hàng
+7 Quản lí vận chuyển 
+- Quản lí thôn gtin vận chuyển hàng từ kho đến khách hàng
+- Ghi nhận thông tin phương tiện vận chuyển và cập nhật trạng thái vận chuyển
+## User stories và riquirement cho kỹ thuật viên
+User stories
+- Là một kỹ thuật viên , tôi mong muốn 
