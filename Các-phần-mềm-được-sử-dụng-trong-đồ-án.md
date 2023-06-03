@@ -18,6 +18,7 @@ chúng em dùng gg sheet
 ![github](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/17db3e51-6b73-48ed-9b7b-0f5b049adb8b)
 
 ## Lập trình 
-![vs](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/c32c15f9-f882-4719-aa0e-83cae94f861c)
+
+![download](https://github.com/Anhvu210103/-SE104.L23/assets/102360639/d8be828e-33af-43ac-9490-e98374c05297)
 
 ## Ngôn ngữ sử dụng
