@@ -9,3 +9,5 @@ Trong tuần tiếp theo tập trung :
 + Doanh tiếp tục hoàn thiện wiki.
 + Vũ tham khảo và dựa theo ý tưởng được Trung đưa ra và nhóm đồng ý để code web.
 **Hoàn thành dl đúng hạn trước tối 25 để họp và đưa ra phương thức báo cáo.**
+## 25/5 -> 10/6
+dựa vào wiki và ý tưởng đã đề ra hoàn thành giao diện của trang chủ của web
